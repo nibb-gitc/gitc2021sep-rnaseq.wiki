@@ -49,7 +49,7 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 
 ### NGS解析入門
 
-  * [NIBB GITC 2020年11月 NGS解析入門](https://github.com/nibb-unix/gitc202108-unix/wiki)
+  * [NIBB GITC 2021年08月 NGS解析入門](https://github.com/nibb-unix/gitc202108-unix/wiki)
 
 UNIX 環境の構築に関する資料
 
