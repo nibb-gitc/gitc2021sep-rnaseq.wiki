@@ -7,7 +7,7 @@
 ***
 
 
-1. [[Mac UNIX環境構築ガイド|]] に従って、Command Line Tools と Homebrew をインストール
+1. [[Mac UNIX環境構築ガイド|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/documents/terminal.pdf]] に従って、Command Line Tools と Homebrew をインストール
 
 2. Homebrew の formula を最新のものに更新
 ```
