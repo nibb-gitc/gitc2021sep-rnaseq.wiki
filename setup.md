@@ -8,14 +8,14 @@
     * https://zoom.us/jp-jp/meetings.html
     * 講義はZoomで配信されます。
     * クライアント版を推奨いたします。
-    * インストール・利用方法は[[こちら|]]
+    * インストール・利用方法は[[こちら|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/documents/Zoom_setup.pdf]]
 
   * Slack
     * https://slack.com/intl/ja-jp/downloads/
     * 講義中でのマシントラブル、個別の質問などの対応に使用します。
     * PCやスマートフォンで利用可能です。
     * PCでご利用の場合はクライアント版を推奨いたします。
-    * インストール・利用方法は[[こちら|]]
+    * インストール・利用方法は[[こちら|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/documents/slack_setup.pdf]]
     * インストール方法やワークスペース等、詳細につきましては受講生の皆様にメールでご連絡いたします。
 
 ## 講義内で使用する解析用ソフトウェア(ローカルPCにインストールをお願いします)
@@ -46,9 +46,9 @@
   * VPN接続（Mac, Windows どちらも必須）
     * 基礎生物学研究所内の計算サーバにログインする前に、まずVPN接続を実行する必要があります。詳細につきましては受講生の皆様にメールでご連絡いたします。
   * MacOS
-    * OS標準の"ターミナル.app"を使用します。<br>以下の[[ドキュメント|]] を参考にして、Command Line Tools のインストールまでを終えておいて下さい。
+    * OS標準の"ターミナル.app"を使用します。<br>以下の[[ドキュメント|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/documents/terminal.pdf]] を参考にして、Command Line Tools のインストールまでを終えておいて下さい。
   * Windows10
-    * Windows Subsystem for Linux および Windows Terminal を使用します。<br>以下の[[ドキュメント|]] を参考にして、Windows Terminal までのインストールを終えておいて下さい。
+    * Windows Subsystem for Linux および Windows Terminal を使用します。<br>以下の[[ドキュメント|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/documents/WSL.pdf]] を参考にして、Windows Terminal までのインストールを終えておいて下さい。
 
 ## デュアルディスプレイの推奨
 * 本講習は一般的なノートPCでも受講いただけますが、下記の環境であるとより一層受講しやすくなります。
