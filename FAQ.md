@@ -20,7 +20,7 @@ $ cp /home/courset1/data/IU/etec_1.fq ./
 
 （方法２）フルのデータセットは以下からダウンロードできるのでそこから復活する。
 
-  * https://www.nibb.ac.jp/cproom/gitc/nibb_gitc_rnaseq_20210310.tar.gz
+  * https://www.nibb.ac.jp/
 
 bias5環境にて
 ```
