@@ -31,7 +31,7 @@
 * 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|]]
 * 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|]]
 * 6. [[多変量解析 (Multivariate analysis)|]]
-* 7. [RNA-seq：_de novo_ (RNA-seq analysis pipeline: _de novo_)]()
+* 7. [RNA-seq：_de novo_ (RNA-seq analysis pipeline: _de novo_)]
 * 8. [[Gene Ontology 解析|]]
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信教授まで (shige@nibb.ac.jp)<br> 
