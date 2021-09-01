@@ -62,9 +62,9 @@ IGV (NGSデータ可視化ソフトウェア)実習は自身で用意してい�
 
 コースではRを使った解析を行います。Rの基本的な操作に慣れておいてください。
 
-習熟度の目安としては、plotによる散布図の作製まで（[[R入門 コーステキスト|]] p.1-40上に該当）は最低限マスターしておくこと。
+習熟度の目安としては、plotによる散布図の作製まで（[[R入門 コーステキスト|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/documents/2_R.pdf]] p.1-40上に該当）は最低限マスターしておくこと。
 
-* [[R入門 コーステキスト|]]
+* [[R入門 コーステキスト|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/documents/2_R.pdf]]
 
 ## 統計学に関する宿題
 
