@@ -83,7 +83,7 @@ busco
 * 以降のソフトのインストールはオプションとします
 
 11. eggnog-mapper のインストール　**50GBの空き容量が必要です。**
-* brew で python3 と pip3 がインストールされているか確認、Python 3.9.2、pip 21.0.2... 等と出ればOK（ここでは ```/usr/local/bin``` のパスが重要、Macにプリインストールされている python3 ではなく brew によって入ったものを使う）
+* brew で python3 と pip3 がインストールされているか確認、Python 3.9.2、pip 21.0.2... 等と出ればOK（ここでは ```/usr/local/bin``` のパスが重要、Macにプリインストールされているものや、conda で呼び出される python3 ではなく brew によって入ったものを使う）
 
 ```
 /usr/local/bin/python3 -V
