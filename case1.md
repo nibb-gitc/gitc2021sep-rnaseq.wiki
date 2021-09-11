@@ -292,15 +292,27 @@ L3     L   328381    0.9462179
 ```R
 > D <- estimateCommonDisp(D)                # estimate common dispersion
 > D$common.dispersion
-[1] 0.02656185
+[1] 0.02754912
 
 > D <- estimateTagwiseDisp(D)               # estimate tagwise dispersion
 > summary(D$tagwise.dispersion)
-    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
-0.000415 0.011661 0.032213 0.095506 0.143547 1.299024 
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max.
+0.0004305 0.0191897 0.0563448 0.1045611 0.1444564 1.6492528
 
 > de <- exactTest(D, pair=c("D", "L"))      # significance test to find differentially expressed genes
 > topTags(de)                               # view the most significant genes
+Comparison of groups:  L-D
+                logFC    logCPM        PValue           FDR
+AT3G21720.1 -6.079384 11.918512 7.690762e-299 2.099732e-294
+AT3G47470.1  3.787323 11.748668 4.877531e-261 6.658318e-257
+AT4G10340.1  2.738680 11.449455 1.207057e-241 1.098502e-237
+AT3G54890.1  5.143595 11.691392 1.134049e-215 7.740452e-212
+AT5G54270.1  3.732556 11.138066 1.806195e-205 9.862547e-202
+AT2G38530.1 -5.603987 11.855247 1.815240e-193 8.259949e-190
+AT1G29920.1  8.145324 11.100012 3.007070e-185 1.172843e-181
+AT4G14130.1 -6.105276  9.702302 4.909560e-181 1.675510e-177
+AT3G61470.1  3.334841 10.807586 2.192110e-161 6.649889e-158
+AT1G61520.1  3.409539 11.105621 3.520442e-151 9.611511e-148
 ```
 
 ```R
@@ -323,9 +335,9 @@ edgeRの command `decideTestsDGE`も便利。
 使い方例
 > summary(decideTestsDGE(de, p.value=0.01, lfc=1))
          L-D
-Down     513
-NotSig 25867
-Up       922
+Down     506
+NotSig 25875
+Up       921
 ```
 
 (edgeRのバージョンによって多少結果は異なる)。
@@ -347,12 +359,14 @@ plotMDS(D)
 
 ### 2021-9-11
 
-*
+* minor updates with the latest salmon (v1.4.0) / edgeR ()
+
+### 2021-3-11
+
+* minor changes. Salmon 1.4, R 4.0.4 今回のトレーニングコースの環境での実行結果を反映。
 
 ### 2021-3-10
 
 * count table作成に、salmon quantmerge を使う方法へ変更。以前のrubyスクリプトの方法も記載は残してある。
 
-### 2021-3-11
 
-* minor changes. Salmon 1.4, R 4.0.4 今回のトレーニングコースの環境での実行結果を反映。
