@@ -7,7 +7,7 @@
 ### RNA-seq基礎 3
 * [[ex301]] -- data import and visualization [shige]（確認済：重信）
 * [[ex302]] -- MA plot [shige]　（確認済：重信）
-* [[ex303]] -- Volcano plot [shige]（確認済：確認）
+* [[ex303]] -- Volcano plot [shige]（確認済：重信）
 
 ### RNA-seq解析パイプライン transcript-based (4) and genome-based (5) pipeline
 * [[ex401]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige]（確認済：重信）
