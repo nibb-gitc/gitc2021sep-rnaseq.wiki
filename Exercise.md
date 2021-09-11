@@ -5,7 +5,7 @@
 * [[ex201]] -- IGVによる可視化 [Yamaguchi]　(確認中)（確認済：名前）
 
 ### RNA-seq基礎 3
-* [[ex301]] -- data import and visualization [shige]　(確認中)（確認済：名前）
+* [[ex301]] -- data import and visualization [shige]（確認済：重信）
 * [[ex302]] -- MA plot [shige]　(確認中)（確認済：名前）
 * [[ex303]] -- Volcano plot [shige]　(確認中)（確認済：名前）
 
