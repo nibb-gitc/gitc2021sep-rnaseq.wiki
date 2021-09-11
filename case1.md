@@ -1,5 +1,3 @@
-# 2021/07/01 現在 前回のもの(https://github.com/nibb-gitc/gitc2021mar-rnaseq/wiki/case1 )のコピペ
-
 # Case study 1: Transcript-based RNA-seq pipeline
 
 updated: Sep 11, 2021
@@ -228,7 +226,7 @@ AT1G01050.1            28            15
 AT1G01060.1             0             1
 ```
 
-カラム名の"salmon_out_"が目障りなので削除して、D1, D2などの名前に変更する。
+カラム名の"salmon_out_"が冗長なので削除して、D1, D2などの名前に変更する。
 
 ```R
 > new.colnames <- sub("salmon_out_", "", colnames(dat))
@@ -260,7 +258,7 @@ scatter plot を描いてみよう
 > plot(dat$D1 + 1, dat$L1+1, log="xy")
 ```
 
-## edgeRData import
+## edgeR Data import
 
 ```R
 > library(edgeR)
@@ -273,16 +271,16 @@ scatter plot を描いてみよう
 ## TMM normalization
 
 ```R
-> D <- calcNormFactors(D, method="TMM")    # TMM normalization
+> D <- calcNormFactors(D, method="TMM")
 
 > D$samples                                
    group lib.size norm.factors
-D1     D   232200    1.0902235
-D2     D   211877    1.0865568
-D3     D   237463    1.0633594
-L1     L   362196    0.9137676
-L2     L   316769    0.9182738
-L3     L   328381    0.9461152
+D1     D   232200    1.0893989
+D2     D   211877    1.0862693
+D3     D   237463    1.0644724
+L1     L   362196    0.9139904
+L2     L   316769    0.9179276
+L3     L   328381    0.9462179
 
 # dump normalized count data
 > D.cpm.tmm <- cpm(D, normalized.lib.size=T)
