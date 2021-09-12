@@ -1,5 +1,3 @@
-# 2021/07/01 現在 前回のもの(https://github.com/nibb-gitc/gitc2021mar-rnaseq/wiki/case4 )のコピペ
-
 # Quick Annotation of Trinity Assembly Using BLAST
 
 ダイコン(Raphanus sativus var. hortensis (long and thick root radish)) のRNA-seq データをTrinityでアセンブルした。Trinityで得られたダイコンのコンティグはそれぞれがどのような遺伝子をコードしているだろうか？ここでは、ダイコンのコンティグを対象に、BLASTを使った簡易アノテーションを学ぶ。
