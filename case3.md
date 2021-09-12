@@ -284,6 +284,8 @@ plotMDS(dat)
 ```
 <img src="https://raw.githubusercontent.com/nibb-gitc/gitc2019mar-rnaseq/master/images4wiki/prac3_MDSplot.png" width="480">
 
+期待通り、replicatesどうしが近くにクラスタリングされることが確認できた。
+
 ### DEG analysis
 
 GLMを用いて、ANOVA-likeな解析を行う。３つの実験条件でいずれかの条件で発現変動のある遺伝子を検出する。
@@ -294,15 +296,35 @@ dat <- estimateDisp(dat, design)
 fit <- glmFit(dat, design)
 lrt <- glmLRT(fit, coef=2:3)
 ```
+
 計算結果を確認しよう。
-```
+```R
 topTags(lrt)
+```
+
+結果を変数に格納しておく。
+```R
+>lrt.fdr.sorted <- topTags(lrt, n=nrow(dat))$table
+>head(lrt.fdr.sorted)
+            logFC.treat2D2L logFC.treat4D   logCPM       LR        PValue
+AT2G34430.1       10.252806     4.7295971 10.39740 1420.588 3.336590e-309
+AT1G29920.1        8.222714     2.7541707 10.55323 1407.571 2.237546e-306
+AT5G54770.1        6.772546     1.4471102 10.48549 1286.315 4.789058e-280
+AT3G54890.1        5.154651    -0.2047852 11.18844 1256.429 1.478856e-273
+AT1G29910.1        6.109503     1.3994140 10.77439 1200.277 2.307560e-261
+AT2G34420.1        5.377648     1.3224578 12.23333 1174.850 7.664842e-256
+                      FDR
+AT2G34430.1 9.109558e-305
+AT1G29920.1 3.054473e-302
+AT5G54770.1 4.358362e-276
+AT3G54890.1 1.009393e-269
+AT1G29910.1 1.260020e-257
+AT2G34420.1 3.487758e-252
 ```
 
 DEG遺伝子はいくつあるだろうか？
 
 ```R
-lrt.fdr.sorted <- topTags(lrt, n=nrow(dat))$table
 sum(lrt.fdr.sorted$FDR < 0.05)
 sum(lrt.fdr.sorted$FDR < 0.01)
 ```
@@ -380,6 +402,11 @@ heatmap.2(as.matrix(logcpm.top200), col=heatmapColors, scale="row", trace="none"
 <img src="https://raw.githubusercontent.com/nibb-gitc/gitc2019mar-rnaseq/master/images4wiki/prac3-heatmap3.png" width="480">
 
 ## Revision History
+
+### 2021-9-12
+
+* 動作確認と軽微な修正
+
 
 ### 2021-3-11
 
