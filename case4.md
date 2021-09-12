@@ -121,13 +121,35 @@ $ wc blastx_results_tophit.txt
 
 Ans. 91.4%
 
+## Similarity search with diamond
+
+上記のBLAST検索はかなり時間を要する。diamondを使えば、検索精度をほとんど犠牲にすることなく超高速に検索することが可能である。ここではdiamondを使ってみよう。
+
+```
+diamond makedb --in TAIR10.pep --db TAIR10.dmnd --threads 8
+
+diamond blastx --query Trinity_Daikon.fasta \
+  --db TAIR10.dmnd --evalue 1.0e-8 --max-target-seqs 10 \
+  --outfmt 6 --threads 8 --out diamond_results.txt
+```
+
+驚くほど高速に結果が得られる。
+
+出力フォーマットは--outfmtオプションでBLASTのformat 6 と同じ形式を指定している。従って得られたテーブルは上記で説明したのと全く同じ方法で処理できる。
+
+```
+sort -k1,1 -s -u diamond_results.txt > diamond_results_tophit.txt
+wc diamond_results_tophit.txt
+  21023  252276 1640313 diamond_results_tophit.txt
+```
+
 ## Populate annotations
 
-blastx_results_tophit.txt は、ヒットしたAdabidopsisのIDが記録されているのみなので、具体的になんという名前のどのような機能の遺伝子なのかはいちいちデータベースを検索しなければわからない。これらの情報を追記したいというニーズは大きいだろう。
+blastx_results_tophit.txt （およびdiamond_results_tophit.txt）は、ヒットしたAdabidopsisのIDが記録されているのみなので、具体的になんという名前のどのような機能の遺伝子なのかはいちいちデータベースを検索しなければわからない。これらの情報を追記したいというニーズは大きいだろう。
 
 モデル生物の場合、大半の遺伝子に詳細なアノテーションがついているので、それらの情報を取り入れることを考える。シロイヌナズナの場合、各遺伝子のfunctional annotationは以下のファイルにまとめられており、TAIRのウェブサイトからダウンロードすることができる。
 
-* ftp://ftp.arabidopsis.org/home/tair/Genes/TAIR10_genome_release/TAIR10_functional_descriptions
+* https://www.arabidopsis.org/download_files/Genes/TAIR10_genome_release/TAIR10_functional_descriptions
 
 （このファイルは、~/gitc/data/EX/case4/ ディレクトリにもコピーしてある）。
 
@@ -165,6 +187,15 @@ end
 $ ruby add_TAIRdesc_to_blast6.rb > blastx_results_tophit_annot.txt
 ```
 
+スクリプトの中の、
+```ruby
+result_blast = "blastx_results_tophit.txt"
+```
+```ruby
+result_blast = "diamond_results_tophit.txt"
+```
+に変更すれば、diamondの結果も処理できる。
+
 タブ区切りテキストになっているので、MS Excelなどのスプレッドシートで開くと見易いだろう。
 
 
@@ -173,3 +204,12 @@ $ ruby add_TAIRdesc_to_blast6.rb > blastx_results_tophit_annot.txt
 BLASTは汎用性が高くそして奥の深い配列解析ツールである。私たちは基生研ゲノムインフォマティクストレーニングコースの一つとして、BLAST自由自在を不定期に開催している。以下に最近のコースの資料を公開しているので是非参考にしていただきたい。
 
   * [NIBBトレーニングコースBLAST自由自在](https://github.com/nibb-gitc/gitc2018-blast/wiki)
+
+## Revision History
+
+### 2021-9-12
+
+* TAIR10のファイルのリンクをアップデート
+* diamond での解析を追加。
+
+### 2021-3-XX
