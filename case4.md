@@ -43,7 +43,7 @@ less などで、Trinity_Daikon.fasta の中身を確認しよう。エントリ
 国際コンソーシアムの運営するシロイヌナズナデータベース TAIRから、シロイヌナズナのタンパク質アミノ酸配列セットをダウンロードする。
 
 ダウンロード
-* ftp://ftp.arabidopsis.org/home/tair/Genes/TAIR10_genome_release/TAIR10_blastsets/TAIR10_pep_20110103_representative_gene_model_updated
+* https://www.arabidopsis.org/download_files/Genes/TAIR10_genome_release/TAIR10_blastsets/TAIR10_pep_20110103_representative_gene_model_updated
 
 （このファイルは、~/gitc/data/EX/case4/ ディレクトリにもコピーしてある）。
 
