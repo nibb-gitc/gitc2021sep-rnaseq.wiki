@@ -52,6 +52,8 @@ git clone https://github.com/TransDecoder/TransDecoder
 (cd TransDecoder)
 ```
 
+#### 9/13 現在、下記のインストールの動作が確認できません、数時間待っても終わらない場合はインストールを中断し、BUSCO部分は聴講のみでお願いいたします
+
 8. miniconda を利用して [BUSCO](https://busco.ezlab.org/) をインストール　**4GBほどの空き容量が必要です**
     * Minicondaは、Pythonの環境構築パッケージである Anacondaの縮小版です。必要最低限の物がパッケージされています
     * [Anaconda](https://ja.wikipedia.org/wiki/Anaconda_(Python%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3))　(Wikipedia) 
