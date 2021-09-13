@@ -14,7 +14,7 @@
 * [[ex401]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige]（確認済：重信）
 * [[ex402]] -- edgeR: Differential expression analysis (classic) [shige]　（確認済：重信）
 * [[ex403]] -- [advanced] edgeR (linear model) [shige]（確認済：重信）
-* [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi]　(確認中)（確認済：名前）
+* [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi]　（確認済：山口）
 
 ### 多変量解析
 * [[ex601]] -- 階層クラスタリング[Sato]　（確認済：佐藤）
