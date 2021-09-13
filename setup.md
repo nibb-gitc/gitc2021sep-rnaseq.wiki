@@ -30,7 +30,7 @@
       * ggnewscale
       * ggridges
       * ggupset<br>
-    * Bioconductorのパッケージとして (https://bioconductor.org/install/を参照)
+    * Bioconductorのパッケージとして (https://bioconductor.org/install/ を参照)
       * edgeR
       * topGO
       * org.Mm.eg.db
