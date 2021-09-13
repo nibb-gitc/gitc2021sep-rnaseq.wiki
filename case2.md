@@ -146,10 +146,8 @@ prepDE.pyあるいはprepDE.py3 を使う。(stringtie開発者がedgeR / DEseq2
 $ python2 prepDE.py -i stringtie_count
 あるいは
 $ prepDE.py3 -i stringtie_count
-
-今回のシステムはどちらにも対応させているが、python2を利用の場合は前者、python3の場合は後者となる。
-
 ```
+今回のシステムはどちらにも対応させているが、python2を利用の場合は前者、python3の場合は後者となる。
 
 Results => transcript_count_matrix.csv, gene_count_matrix.csv
 
