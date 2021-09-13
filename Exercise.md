@@ -2,7 +2,7 @@
 
 ### NGSの基礎 1, 2
 * [[ex101]] -- NGS基礎復習問題集 [Nishide] （確認済：西出）
-* [[ex201]] -- IGVによる可視化 [Yamaguchi]　(確認中)（確認済：名前）
+* [[ex201]] -- IGVによる可視化 [Yamaguchi]　(確認中)（確認済：山口）
 * [[ex202]] -- IGVによる可視化（特別編SARS-CoV-2）[Shigenobu] (改訂中：重信)
 
 ### RNA-seq基礎 3
