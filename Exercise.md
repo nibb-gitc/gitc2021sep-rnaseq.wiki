@@ -3,7 +3,7 @@
 ### NGSの基礎 1, 2
 * [[ex101]] -- NGS基礎復習問題集 [Nishide] （確認済：西出）
 * [[ex201]] -- IGVによる可視化 [Yamaguchi]　(確認中)（確認済：名前）
-* [[ex202]] -- IGVによる可視化（特別編SARS-CoV-2）[Shigenobu]
+* [[ex202]] -- IGVによる可視化（特別編SARS-CoV-2）[Shigenobu] (改訂中：重信)
 
 ### RNA-seq基礎 3
 * [[ex301]] -- data import and visualization [shige]（確認済：重信）
@@ -37,3 +37,6 @@
 * [[case2]] -- genome-based RNA-seq analysis (HISAT2/StringTie/edgeR workflow) [Yamaguchi]　(確認中)（確認済：名前）
 * [[case3]] -- transcript-based RNA-seq, multivariate analysis of three samples including clustering (salmon/edgeR ) [shige]（確認済：重信）
 * [[case4]] -- Annotate Trinity assembly using BLAST [shige]（確認済：重信）
+
+## 演習　特別編　SARS-CoV-2
+* [[ex202]] -- IGVによる可視化（SARS-CoV-2）[Shigenobu] (改訂中：重信)
