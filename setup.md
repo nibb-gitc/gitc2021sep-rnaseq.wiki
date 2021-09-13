@@ -25,18 +25,19 @@
   * R　
     * https://www.r-project.org/
     * 追加のパッケージとして 
-      * edgeR
       * dendextend
       * gplots
+      * ggnewscale
+      * ggridges
+      * ggupset<br>
+    * Bioconductorのパッケージとして (https://bioconductor.org/install/を参照)
+      * edgeR
       * topGO
       * org.Mm.eg.db
       * org.Sc.sgd.db
       * AnnotationHub
-      * clusterProfiler
-      * ggnewscale
-      * ggridges
-      * ggupset<br>
-      が必要です。関連するパッケージも含めてインストールしてください。
+      * clusterProfiler<br>
+      が必要です。それぞれ関連するパッケージも含めてインストールしてください。
   * 表計算ソフトウェア（必須ではありません）
     * データの閲覧にのみ使用します。
     * Excel, OpenOffice Calc, Numbers など何を使用しても構いません。
