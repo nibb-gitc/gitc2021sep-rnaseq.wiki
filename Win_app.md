@@ -124,7 +124,7 @@ conda install -c bioconda -c conda-forge busco=5.0.0
 
 13. インストールが終了したら、conda を終了しておきます。BUSCOを利用する時に再度起動します。
 ```
-conda deactivate base　（終了）
+conda deactivate　（終了）
 conda activate base　（起動）
 busco
 ```
