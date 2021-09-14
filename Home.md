@@ -24,7 +24,7 @@
 
 カラー版 PDF
 
-* 0. [[Introduction|]]
+* 0. [[Introduction|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/0_GITC2109-overview_HO.pdf]]
 * 1. [[NGS 基本フォーマットとツール 復習と補足 (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/1_NGS_advanced.pdf]]
 * 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/2_NGS_IGV.pdf]]
 * 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/3_GITC2109-RNAseqPLbasic_HO.pdf]]
