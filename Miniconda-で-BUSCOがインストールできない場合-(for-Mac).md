@@ -1,4 +1,4 @@
-[BUSCO](https://busco.ezlab.org/busco_userguide.html)の、Manual installation　を試す
+[BUSCO](https://busco.ezlab.org/busco_userguide.html)の、**Manual installation**　を実行する
 
 長丁場なので無理にインストールする必要はない
 
