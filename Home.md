@@ -62,9 +62,6 @@ NGS Informatics
 * [samtools] (http://www.htslib.org)
 * [bowtie2] (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
 * [RSEM] (http://deweylab.biostat.wisc.edu/rsem/)
-* [eXpress] (http://bio.math.berkeley.edu/eXpress/overview.html)
-* [tophat2] (https://ccb.jhu.edu/software/tophat/index.shtml)
-* [cufflinks] (http://cole-trapnell-lab.github.io/cufflinks/)
 * [bedtools] (https://github.com/arq5x/bedtools2)
 * [IGV] (http://www.broadinstitute.org/software/igv/)
 * [JBrowse] (http://jbrowse.org/)
@@ -74,6 +71,7 @@ NGS Informatics
 * [Salmon] (https://combine-lab.github.io/salmon/)
 * [SRAtoolkit] (https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=toolkit_doc&f=std)
 * [cutadapt] (https://cutadapt.readthedocs.io/en/stable/)
+* [seqkit] (https://bioinf.shenwei.me/seqkit/)
 
 R
 * [R home] (http://cran.r-project.org/)
@@ -88,6 +86,12 @@ Programing
 
 Gene Ontology
 * [Gene Ontology Consortium](http://www.geneontology.org/)
+
+NGS Informatics (Obsolete)
+
+* [eXpress] (http://bio.math.berkeley.edu/eXpress/overview.html)
+* [tophat2] (https://ccb.jhu.edu/software/tophat/index.shtml)
+* [cufflinks] (http://cole-trapnell-lab.github.io/cufflinks/)
 
 ### 参考図書
 
