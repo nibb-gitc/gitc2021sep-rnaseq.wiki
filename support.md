@@ -11,4 +11,5 @@
 
 ## 解析用ソフトウェアを自身のPCにインストールする方法
 * [[Mac|Mac_app]]
+  * [[BUSCOがminicondaでインストールできない場合|BUSCO Manual installation]]
 * [[Windows|Win_app]]
