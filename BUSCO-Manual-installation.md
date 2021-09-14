@@ -32,7 +32,7 @@ pip3 install biopython
 pip3 install sepp
 ```
 
-#### [metaeuk](https://github.com/soedinglab/metaeuk) インストール
+#### metaeuk インストール
 
 [ここ](https://mmseqs.com/metaeuk/)　から、metaeuk-osx-universal.tar.gz をダウンロードして解凍、以下は metaeuk がホームディレクトリにあるものとし、```/usr/local/bin``` にシンボリックリンクを置いてパスを通す
 
