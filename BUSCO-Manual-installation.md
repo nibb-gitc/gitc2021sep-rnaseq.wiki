@@ -4,7 +4,7 @@
 
 > Supported OS
 > BUSCO is being developed and tested on multiple distributions of Linux (e.g. Arch Linux, CentOS, Ubuntu). 
-> We do not support > MacOS but BUSCO should work on it, 
+> We do not support MacOS but BUSCO should work on it, 
 > although Augustus seems to cause troubles on some BSD-derived systems, including MacOS.  
 > Consider the Docker container if you work on incompatible environments.
 
