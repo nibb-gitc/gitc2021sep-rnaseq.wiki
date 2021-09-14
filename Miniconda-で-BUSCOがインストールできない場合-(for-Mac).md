@@ -48,6 +48,10 @@ brew install prodigal
 brew install hmmer
 ```
 
-
-
+#### BUSCO インストール
+```
+git clone https://gitlab.com/ezlab/busco.git
+cd busco/
+sudo python3 setup.py install
+```
 
