@@ -23,7 +23,7 @@ cd Augustus
 make augustus
 export PATH="~/Augustus/bin:~/Augustus/scripts:$PATH"
 export AUGUSTUS_CONFIG_PATH="~/Augustus/config/"
-echo $SHELL
+echo ${SHELL}
 ```
 * /bin/bash の場合、```~/.bash_profile```
 * /bin/zsh の場合、```~/.zshrc``` に、下記の2行を書き足す
