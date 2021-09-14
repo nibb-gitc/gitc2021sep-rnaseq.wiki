@@ -8,7 +8,7 @@
 > although Augustus seems to cause troubles on some BSD-derived systems, including MacOS.  
 > Consider the Docker container if you work on incompatible environments.
 
-↑ ということだし、長丁場なので無理にインストールする必要はない
+↑ ということだし、長丁場なので無理にインストールする必要はない。もちろんDockerにチャレンジいただいてもOK
 
 #### Augustusに必要なもののインストール
 ```
