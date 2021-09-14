@@ -1,3 +1,5 @@
+### Miniconda で BUSCOがインストールできない場合 (for Mac)
+
 [BUSCO](https://busco.ezlab.org/busco_userguide.html)の、**Manual installation**　を実行する
 
 長丁場なので無理にインストールする必要はない
