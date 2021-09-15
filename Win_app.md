@@ -119,7 +119,7 @@ conda activate base
 
 12. conda環境が起動した状態（プロンプト前に (base) と出ている状態）でBUSCOをインストールします。この作業には時間がかかります（30分〜）。
 ```
-conda install -c bioconda -c conda-forge busco=5.0.0
+conda install -c bioconda -c conda-forge busco=5.2.2
 ```
 
 13. インストールが終了したら、conda を終了しておきます。BUSCOを利用する時に再度起動します。
