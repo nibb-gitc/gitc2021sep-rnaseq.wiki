@@ -68,7 +68,7 @@ https://daehwankimlab.github.io/hisat2/download/
 
 でhisat2を実行できます。
 
-初回起動時のみ、最近のMacOSでは、開発元を検証できない場合の警告が表示されます。　（画像を追加します）
+初回起動時のみ、最近のMacOSでは、開発元を検証できない場合の警告が表示されます。
 ![Link Text](https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/images/hisat2_1.png "hisat2_1.png")
 
 この場合、一旦キャンセルしたあと、「システム環境設定」→「セキュリティとプライバシー」→「一般」を見ると、"hiast2からのソフトを許可します"という選択肢があります。これをOKすると、該当の警告はでなくなります。
