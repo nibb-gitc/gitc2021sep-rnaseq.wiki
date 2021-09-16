@@ -36,6 +36,9 @@ brew install diamond
 brew install wget
 ```
 
+brewでhisat2をインストールした際正常に動作しないことがあります。<br>
+その場合はFAQのページを参考に対応をお願いします。 [FAQ](https://github.com/nibb-gitc/gitc2021sep-rnaseq/wiki/FAQ)
+
 5. [stringtie](https://github.com/gpertea/stringtie) から、```prepDE.py``` および ```prepDE.py3``` をダウンロードしておく
 
 6. [gffread](https://github.com/gpertea/gffread) を ```git``` および ```make``` コマンドでインストール
