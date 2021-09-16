@@ -2,5 +2,5 @@
 
 P.10 BUSCO
 
-正: busco -m transcriptome contigs.fa –o OUTPUT –l lineage
+正: busco -m transcriptome contigs.fa –o OUTPUT –l lineage<br>
 誤: BUSCO –m transcriptome contigs.fa –o OUTPUT –l lineage
