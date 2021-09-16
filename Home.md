@@ -31,7 +31,7 @@
 * 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/4_GITC2103-RNAseqTranscriptBased_HO.pdf]]
 * 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/5_RNA-Seq%20genome%20base.pdf]]
 * 6. [[多変量解析 (Multivariate analysis)|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/6_NIBB_training_course_2021Sep_MS_p-h_v1.pdf]]
-* 7. [RNA-seq：_de novo_ (RNA-seq analysis pipeline: _de novo_)](https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/7_GITC2103-RNAseqDeNovo_HO.pdf) #Errataあり Errata(https://github.com/nibb-gitc/gitc2021sep-rnaseq/wiki/Errata)
+* 7. [RNA-seq：_de novo_ (RNA-seq analysis pipeline: _de novo_)](https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/7_GITC2103-RNAseqDeNovo_HO.pdf) #Errataあり [[Errata|https://github.com/nibb-gitc/gitc2021sep-rnaseq/wiki/Errata]]
 * 8. [[Gene Ontology 解析|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/8_GOanalysis.pdf]]
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信教授まで (shige@nibb.ac.jp)<br> 
