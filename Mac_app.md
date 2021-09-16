@@ -37,7 +37,8 @@ brew install wget
 ```
 
 brewでhisat2をインストールした際正常に動作しないことがあります。<br>
-その場合はFAQのページを参考に対応をお願いします。 [FAQ](https://github.com/nibb-gitc/gitc2021sep-rnaseq/wiki/FAQ)
+その場合はFAQのページを参考に対応をお願いします。 <br>
+FAQ: https://github.com/nibb-gitc/gitc2021sep-rnaseq/wiki/FAQ
 
 5. [stringtie](https://github.com/gpertea/stringtie) から、```prepDE.py``` および ```prepDE.py3``` をダウンロードしておく
 
