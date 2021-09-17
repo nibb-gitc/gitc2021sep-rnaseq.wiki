@@ -22,7 +22,7 @@
 
 ## 講義資料
 
-カラー版 PDF
+カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 
 * 0. [[Introduction|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/0_GITC2109-overview_HO.pdf]]
 * 1. [[NGS 基本フォーマットとツール 復習と補足 (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|https://github.com/nibb-gitc/gitc2021sep-rnaseq/blob/main/textbook/1_NGS_advanced.pdf]]
