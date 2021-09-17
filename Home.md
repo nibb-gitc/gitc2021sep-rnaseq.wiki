@@ -4,7 +4,7 @@
 
 「RNA-seq入門 ： RNA-seq解析パイプライン」
 
-[公式HP@基生研](https://www.nibb.ac.jp/gitc/2021-1st/)
+[公式HP@NIBB](https://www.nibb.ac.jp/gitc/2021-1st/)
 
 ## オンライン受講のための環境構築について
 
