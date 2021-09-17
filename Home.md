@@ -1,4 +1,4 @@
-# NIBB GITC 2021年9月 RNA-seq入門
+# NIBB GITC 2021 夏 RNA-seq入門
 
 基礎生物学研究所 ゲノムインフォマティクス・トレーニングコース 2021年9月 RNA-seq入門
 
